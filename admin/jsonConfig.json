@@ -124,6 +124,28 @@
                     "lg": 2,
                     "xl": 2
                 },
+                "pingInterval": {
+                    "type": "number",
+                    "min": 1000,
+                    "label": "Ping interval",
+                    "help": "ping_help",
+                    "xs": 12,
+                    "sm": 12,
+                    "md": 6,
+                    "lg": 2,
+                    "xl": 2
+                },
+                "pingTimeout": {
+                    "type": "number",
+                    "min": 1000,
+                    "label": "Ping timeout",
+                    "help": "ms",
+                    "xs": 12,
+                    "sm": 12,
+                    "md": 6,
+                    "lg": 2,
+                    "xl": 2
+                },
                 "compatibilityV2": {
                     "hidden": "true",
                     "type": "checkbox",

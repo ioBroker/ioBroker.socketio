@@ -22,5 +22,9 @@
   "Language for only this instance": "Langue pour cette instance uniquement",
   "Main settings": "Paramètres principaux",
   "Login timeout": "Délai de connexion",
-  "sec": "s"
+  "sec": "s",
+  "Ping interval": "Intervalle de ping",
+  "Ping timeout": "Délai d'attente du ping",
+  "ms": "ms",
+  "ping_help": "ms. Rapidité de détection d'une connexion perdue ; des valeurs plus petites la détectent plus tôt, p. ex. après un basculement. Par défaut 120000 / 30000"
 }

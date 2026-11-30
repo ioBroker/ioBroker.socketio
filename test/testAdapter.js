@@ -39,6 +39,8 @@ describe(`Test ${adapterShortName} adapter`, function () {
             config.common.loglevel = 'debug';
 
             //config.native.dbtype   = 'sqlite';
+            config.native.pingInterval = 10000;
+            config.native.pingTimeout = '5000'; // admin may store a string
 
             await setup.setAdapterConfig(config.common, config.native);
 
@@ -75,6 +77,16 @@ describe(`Test ${adapterShortName} adapter`, function () {
             }
             done();
         });
+    });
+
+    it(`Test ${adapterShortName} adapter: uses the configured ping`, async function () {
+        this.timeout(10000);
+        // the handshake of socket.io 2 (EIO 3) announces the ping settings of the server
+        const res = await fetch('http://127.0.0.1:8084/socket.io/?EIO=3&transport=polling');
+        const text = await res.text();
+        const handshake = JSON.parse(text.substring(text.indexOf('{'), text.lastIndexOf('}') + 1));
+        expect(handshake.pingInterval).to.be.equal(10000);
+        expect(handshake.pingTimeout).to.be.equal(5000);
     });
     /**/
 

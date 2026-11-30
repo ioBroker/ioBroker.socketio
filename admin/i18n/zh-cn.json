@@ -22,5 +22,9 @@
   "Language for only this instance": "仅此实例的语言",
   "Main settings": "主要设置",
   "Login timeout": "登录超时",
-  "sec": "秒"
+  "sec": "秒",
+  "Ping interval": "Ping 间隔",
+  "Ping timeout": "Ping 超时",
+  "ms": "毫秒",
+  "ping_help": "毫秒。检测连接丢失的速度；较小的值可更早检测到，例如在故障切换后。默认 120000 / 30000"
 }

@@ -22,5 +22,9 @@
   "Language for only this instance": "Linguaggio solo per questa istanza",
   "Main settings": "Impostazioni principali",
   "Login timeout": "Timeout di accesso",
-  "sec": "sec"
+  "sec": "sec",
+  "Ping interval": "Intervallo di ping",
+  "Ping timeout": "Timeout del ping",
+  "ms": "ms",
+  "ping_help": "ms. Quanto velocemente viene rilevata una connessione persa; valori più piccoli la rilevano prima, ad es. dopo un failover. Predefinito 120000 / 30000"
 }

@@ -22,5 +22,9 @@
   "Language for only this instance": "Sprache nur für diese Instanz",
   "Main settings": "Haupteinstellungen",
   "Login timeout": "Login-Timeout",
-  "sec": "Sek."
+  "sec": "Sek.",
+  "Ping interval": "Ping-Intervall",
+  "Ping timeout": "Ping-Timeout",
+  "ms": "ms",
+  "ping_help": "ms. Wie schnell eine verlorene Verbindung erkannt wird; kleinere Werte erkennen sie früher, z. B. nach einem Failover. Standard 120000 / 30000"
 }
