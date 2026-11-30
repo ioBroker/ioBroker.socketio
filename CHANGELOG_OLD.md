@@ -1,4 +1,8 @@
 # Older changes
+## 7.1.3 (2026-04-13)
+* (@GermanBluefox) Fixed possible problems
+* (@GermanBluefox) Updated packages
+
 ## 7.0.8 (2025-03-04)
 * (@GermanBluefox) Removed the frequent debug output
 

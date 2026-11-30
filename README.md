@@ -80,7 +80,7 @@ Smaller values (e.g. 10000 and 5000) detect it sooner, at the cost of one ping p
 -->
 
 ## Changelog
-### **WORK IN PROGRESS**
+### 9.1.0 (2026-11-30)
 * (@AlanSRU) Added the settings *Ping interval* and *Ping timeout* of socket.io (defaults unchanged: 120000/30000 ms), see ioBroker/socketio-package#25
 * (@GermanBluefox) Improved authentication
 * (@GermanBluefox) Updated packages
@@ -101,10 +101,6 @@ Smaller values (e.g. 10000 and 5000) detect it sooner, at the cost of one ping p
 * (@GermanBluefox) Updated packages
 * (@GermanBluefox) Moved socketio server classes to a separate package
 * (@GermanBluefox) A minimal node.js version is 20
-
-### 7.1.3 (2026-04-13)
-* (@GermanBluefox) Fixed possible problems
-* (@GermanBluefox) Updated packages
 
 [Older changelogs can be found there](CHANGELOG_OLD.md)
 

@@ -1,7 +1,7 @@
 {
   "common": {
     "name": "socketio",
-    "version": "9.0.2",
+    "version": "9.1.0",
     "titleLang": {
       "en": "socket.io",
       "de": "socket.io",
@@ -29,6 +29,19 @@
       "zh-cn": "该适配器允许与ioBroker通信不同的Web应用程序"
     },
     "news": {
+      "9.1.0": {
+        "en": "Added the settings *Ping interval* and *Ping timeout* of socket.io (defaults unchanged: 120000/30000 ms), see ioBroker/socketio-package#25\nImproved authentication\nUpdated packages",
+        "de": "*Ping-Intervall* und *Ping-Timeout* von socket.io hinzugefügt (Standard: 120000/30000 ms), siehe ioBroker/SocketIO-Paket #25\nBessere Authentifizierung\nNeue Pakete",
+        "ru": "Добавлены настройки *Интервал пинга* и *Тайм-аут пинга* для socket.io (значения по умолчанию без изменений: 120000/30000 мс), см. IOBroker/SocketIO-пакет #25\nУлучшенная аутентификация\nОбновленные пакеты",
+        "pt": "Foram adicionados os ajustes *Ping* e *Pingtimeout* de socket.io (padrão: 120000/30000 ms), veja IOBroker/socketio-package #25\nMelhor autenticação\nPacotes novos",
+        "nl": "De instellingen *Ping interval* en *Ping timeout* van socket.io toegevoegd (standaardinstellingen ongewijzigd: 120000/30000 ms), zie IOBroker/Socketio-package #25\nVerbeterde authenticatie\nBijgewerkte pakketten",
+        "fr": "Ajout des paramètres *Intervalle ping* et *Délai de ping* de socket.io (par défaut : 120000/30 000 ms), voir IObroker/SocketIO-Package #25\nAuthentification améliorée\nPackages mis à jour",
+        "it": "Aggiunte le impostazioni *Ping interval* e *Ping timeout* di socket.io (valori invariati: 120000/30000 ms), vedi IOBroker/SocketIO-Package #25\nAutenticazione migliorata\nPacchi nuovi",
+        "es": "Se han añadido los ajustes *Intervalo de ping* y *tiempo de espera de ping* de socket.io (los valores por defecto no cambian: 120 000/30 000 ms), consulte IOBroker/SocketIO-Package #25\nAutenticación mejorada\nPaquetes nuevos",
+        "pl": "Dodano ustawienia*Interwał ping* i *Czas przerwy ping* socket.io (domyślne ustawienia niezmienione: 120000/30000 ms), patrz IOBroker/Socketio-package #25\nLepsze uwierzytelni\nZaktualizowane pakiety",
+        "uk": "Додано налаштування *Інтервал пінгу* і *Час очікування пінгу* для socket.io (за замовчуванням незмінно: 120000/30000 мс), див. IObroker/Socketio-package #25\nПокращена аутентифікація\nОновлені пакети",
+        "zh-cn": "添加了 socket.io 的设置 *Ping 间隔*和 *Ping 超时*（默认值不变：120000/30000 毫秒），参见 iobroker/socketio-Package #25\n改进了身份验证\n更新的软件包"
+      },
       "9.0.2": {
         "en": "The listening port is reported to the registry of used resources of js-controller 8. Added `@iobroker/webserver` as a direct dependency\nAdmin 7.6.20+ is required. Added Ukrainian and missing translations. Compact mode no longer can exit the whole host process\nAdded `socket.io` as a direct dependency to fix the crash \"socketClass is not a constructor\" (#302)",
         "de": "Der Abhörport wird dem Ressourcenregister von JS-Controller 8 gemeldet. `@iobroker /webserver` als direkte Abhängigkeit hinzugefügt\nAdmin 7.6.20+ ist nötig. Ukrainisch und fehlende Übersetzungen hinzugefügt. Der Kompaktmodus beendet nicht mehr den Host-Prozess\n`socket.io` als direkte Abhängigkeit zum Absturz „SocketClass is not a constructor“ hinzugefügt (#302)",
@@ -106,19 +119,6 @@
         "pl": "Naprawiono problem z prawami użytkownika\n",
         "uk": "Виправлено проблему з правами користувачів\n",
         "zh-cn": "纠正了用户权利的问题\n"
-      },
-      "7.0.6": {
-        "en": "Added OAuth2 support",
-        "de": "OAuth2 Unterstützung hinzugefügt",
-        "ru": "Поддержка OAuth2",
-        "pt": "Adicionado suporte OAuth2",
-        "nl": "OAuth2-ondersteuning toegevoegd",
-        "fr": "Ajout du support OAuth2",
-        "it": "Aggiunto il supporto OAuth2",
-        "es": "Apoyo adicional OAuth2",
-        "pl": "Dodano wsparcie OAuth2",
-        "uk": "Додано підтримку OAuth2",
-        "zh-cn": "添加 OAuth2 支持"
       }
     },
     "authors": [
