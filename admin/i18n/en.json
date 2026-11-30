@@ -22,5 +22,9 @@
   "Language for only this instance": "Language for only this instance",
   "Main settings": "Main settings",
   "Login timeout": "Login timeout",
-  "sec": "sec"
+  "sec": "sec",
+  "Ping interval": "Ping interval",
+  "Ping timeout": "Ping timeout",
+  "ms": "ms",
+  "ping_help": "ms. How fast a lost connection is detected; smaller values detect it sooner, e.g. after a failover. Default 120000 / 30000"
 }

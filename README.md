@@ -70,12 +70,19 @@ On some web-sockets clients, there is a performance problem with communication.
 Sometimes this issue is due to the fallback of socket.io communication on a long polling mechanism.
 You can set the option *Force Web-Sockets* to force using only web-sockets transport.
 
+*Ping interval* and *Ping timeout* (in ms, default 120000 and 30000) define how fast a lost connection is detected.
+With the defaults, a client may show frozen values for up to 2.5 minutes after the server is gone, e.g. after a failover to another host.
+Smaller values (e.g. 10000 and 5000) detect it sooner, at the cost of one ping per client per interval. Values below 1000 ms are raised to 1000 ms.
+
 <!--
 	Placeholder for the next version (at the beginning of the line):
 	### **WORK IN PROGRESS**
 -->
 
 ## Changelog
+### **WORK IN PROGRESS**
+* (@AlanSRU) Added the settings *Ping interval* and *Ping timeout* of socket.io (defaults unchanged: 120000/30000 ms), see ioBroker/socketio-package#25
+
 ### 9.0.2 (2026-10-13)
 * (@GermanBluefox) The listening port is reported to the registry of used resources of js-controller 8. Added `@iobroker/webserver` as a direct dependency
 * (@GermanBluefox) Admin 7.6.20+ is required. Added Ukrainian and missing translations. Compact mode no longer can exit the whole host process

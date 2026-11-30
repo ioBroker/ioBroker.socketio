@@ -22,5 +22,9 @@
   "Language for only this instance": "Idioma apenas para esta instância",
   "Main settings": "Configurações principais",
   "Login timeout": "Tempo limite de login",
-  "sec": "seg"
+  "sec": "seg",
+  "Ping interval": "Intervalo de ping",
+  "Ping timeout": "Tempo limite do ping",
+  "ms": "ms",
+  "ping_help": "ms. Quão rápido uma ligação perdida é detetada; valores menores detetam-na mais cedo, p. ex. após um failover. Padrão 120000 / 30000"
 }

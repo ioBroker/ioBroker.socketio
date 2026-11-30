@@ -14,4 +14,8 @@ export interface SocketIoAdapterConfig {
     leCheckPort: number | string;
     forceWebSockets: boolean;
     compatibilityV2: boolean;
+    /** Interval in ms between the pings of the server (default 120000) */
+    pingInterval: number | string;
+    /** Time in ms to wait for the answer to a ping before the connection is closed (default 30000) */
+    pingTimeout: number | string;
 }

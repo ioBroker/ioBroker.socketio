@@ -22,5 +22,9 @@
   "Language for only this instance": "Taal voor alleen deze instantie",
   "Main settings": "Hoofdinstellingen",
   "Login timeout": "Time-out van de aanmelding",
-  "sec": "sec"
+  "sec": "sec",
+  "Ping interval": "Ping-interval",
+  "Ping timeout": "Ping-time-out",
+  "ms": "ms",
+  "ping_help": "ms. Hoe snel een verbroken verbinding wordt gedetecteerd; kleinere waarden detecteren dit eerder, bijv. na een failover. Standaard 120000 / 30000"
 }

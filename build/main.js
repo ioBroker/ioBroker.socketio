@@ -46,6 +46,18 @@ const cookie_parser_1 = __importDefault(require("cookie-parser"));
 const adapter_core_1 = require("@iobroker/adapter-core"); // Get common adapter utils
 const webserver_1 = require("@iobroker/webserver");
 const socketio_server_1 = require("@iobroker/socketio-server");
+/** Smallest accepted ping value in ms, so that a too small value does not cause permanent reconnects */
+const MIN_PING_MS = 1000;
+/**
+ * Convert a ping setting into milliseconds, the same way as `@iobroker/socketio-server` does for web
+ *
+ * @param value the setting, as number or numeric string
+ * @param defaultValue used if the setting is empty or invalid
+ */
+function toPingMs(value, defaultValue) {
+    const ms = parseInt(value, 10);
+    return Number.isFinite(ms) && ms > 0 ? Math.max(ms, MIN_PING_MS) : defaultValue;
+}
 class SocketIoAdapter extends adapter_core_1.Adapter {
     server = {
         server: null,
@@ -313,8 +325,8 @@ class SocketIoAdapter extends adapter_core_1.Adapter {
                 };
                 this.server.io = new socketio_server_1.SocketIO(settings, this);
                 const socketOptions = {
-                    pingInterval: 120000,
-                    pingTimeout: 30000,
+                    pingInterval: toPingMs(this.config.pingInterval, 120000),
+                    pingTimeout: toPingMs(this.config.pingTimeout, 30000),
                     cors: {
                         // for socket.4.x
                         origin: '*',

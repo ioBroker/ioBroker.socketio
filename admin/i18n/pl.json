@@ -22,5 +22,9 @@
   "Language for only this instance": "Język tylko dla tej instancji",
   "Main settings": "Ustawienia główne",
   "Login timeout": "Limit czasu logowania",
-  "sec": "s"
+  "sec": "s",
+  "Ping interval": "Interwał pingu",
+  "Ping timeout": "Limit czasu pingu",
+  "ms": "ms",
+  "ping_help": "ms. Jak szybko wykrywane jest utracone połączenie; mniejsze wartości wykrywają je wcześniej, np. po przełączeniu awaryjnym. Domyślnie 120000 / 30000"
 }

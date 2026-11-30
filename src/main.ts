@@ -17,6 +17,20 @@ import type { SocketIoAdapterConfig } from './types';
 
 type Server = HttpServer | HttpsServer;
 
+/** Smallest accepted ping value in ms, so that a too small value does not cause permanent reconnects */
+const MIN_PING_MS = 1000;
+
+/**
+ * Convert a ping setting into milliseconds, the same way as `@iobroker/socketio-server` does for web
+ *
+ * @param value the setting, as number or numeric string
+ * @param defaultValue used if the setting is empty or invalid
+ */
+function toPingMs(value: number | string | undefined, defaultValue: number): number {
+    const ms = parseInt(value as string, 10);
+    return Number.isFinite(ms) && ms > 0 ? Math.max(ms, MIN_PING_MS) : defaultValue;
+}
+
 export class SocketIoAdapter extends Adapter {
     declare public config: SocketIoAdapterConfig;
     private server: {
@@ -314,8 +328,8 @@ export class SocketIoAdapter extends Adapter {
 
                     this.server.io = new SocketIO(settings, this);
                     const socketOptions: SocketIoOptions = {
-                        pingInterval: 120000,
-                        pingTimeout: 30000,
+                        pingInterval: toPingMs(this.config.pingInterval, 120000),
+                        pingTimeout: toPingMs(this.config.pingTimeout, 30000),
                         cors: {
                             // for socket.4.x
                             origin: '*',

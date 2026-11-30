@@ -182,6 +182,8 @@
     "certChained": "",
     "defaultUser": "admin",
     "forceWebSockets": false,
+    "pingInterval": 120000,
+    "pingTimeout": 30000,
     "leEnabled": false,
     "leUpdate": false,
     "leCheckPort": 80,
