@@ -10,6 +10,18 @@ let onStateChanged = null;
 
 const adapterShortName = setup.adapterName.substring(setup.adapterName.indexOf('.') + 1);
 const runningMode = require('../io-package.json').common.mode;
+const { readFileSync } = require('node:fs');
+
+/** js-controller creates the user admin with this password */
+const ADMIN_PASSWORD = 'iobroker';
+const EXAMPLE_PAGE = readFileSync(`${__dirname}/../example/index.html`, 'utf8');
+const LOGIN_PAGE = readFileSync(`${__dirname}/../public/index.html`, 'utf8');
+
+/** The start page, requested with user and password in the URL */
+async function getPage(user, pass) {
+    const res = await fetch(`http://127.0.0.1:8084/?${new URLSearchParams({ user, pass })}`);
+    return res.text();
+}
 
 function checkConnectionOfAdapter(cb, counter) {
     counter = counter || 0;
@@ -41,6 +53,7 @@ describe(`Test ${adapterShortName} adapter`, function () {
             //config.native.dbtype   = 'sqlite';
             config.native.pingInterval = 10000;
             config.native.pingTimeout = '5000'; // admin may store a string
+            config.native.auth = true;
 
             await setup.setAdapterConfig(config.common, config.native);
 
@@ -87,6 +100,26 @@ describe(`Test ${adapterShortName} adapter`, function () {
         const handshake = JSON.parse(text.substring(text.indexOf('{'), text.lastIndexOf('}') + 1));
         expect(handshake.pingInterval).to.be.equal(10000);
         expect(handshake.pingTimeout).to.be.equal(5000);
+    });
+
+    it(`Test ${adapterShortName} adapter: page with user and password`, async function () {
+        this.timeout(10000);
+        expect(await getPage('admin', ADMIN_PASSWORD)).to.be.equal(EXAMPLE_PAGE);
+        expect(await getPage('admin', 'wrong')).to.be.equal(LOGIN_PAGE);
+    });
+
+    it(`Test ${adapterShortName} adapter: no login with the password alone if the user has two-factor authentication`, async function () {
+        this.timeout(10000);
+        const obj = await objects.getObjectAsync('system.user.admin');
+        const original = JSON.parse(JSON.stringify(obj));
+        obj.common.externalAuthentication = { ...obj.common.externalAuthentication, totp: { secret: 'test' } };
+        await objects.setObjectAsync(obj._id, obj);
+        try {
+            expect(await getPage('admin', ADMIN_PASSWORD)).to.be.equal(LOGIN_PAGE);
+        } finally {
+            await objects.setObjectAsync(original._id, original);
+        }
+        expect(await getPage('admin', ADMIN_PASSWORD)).to.be.equal(EXAMPLE_PAGE);
     });
     /**/
 

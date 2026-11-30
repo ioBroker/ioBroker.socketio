@@ -68,6 +68,8 @@ class SocketIoAdapter extends adapter_core_1.Adapter {
     store = null;
     secret = 'Zgfr56gFe87jJOM';
     certificates;
+    /** Model of the OAuth2 server, only with authentication */
+    oauth2Model = null;
     constructor(options = {}) {
         super({
             ...options,
@@ -112,15 +114,37 @@ class SocketIoAdapter extends adapter_core_1.Adapter {
         // d - data
         this.server?.io?.publishInstanceMessageAll(obj.from, obj.message.m, obj.message.s, obj.message.d);
     }
+    /**
+     * Check the user and the password from the URL or from basic authentication.
+     *
+     * Uses the check of the OAuth2 server, so wrong passwords are counted together with the login page, and a
+     * user with two-factor authentication cannot log in with the password alone.
+     *
+     * @param username name or ID of the user
+     * @param password the password
+     * @returns the user without `system.user.`, or null if the login failed
+     */
+    async checkLogin(username, password) {
+        if (!this.oauth2Model) {
+            return null;
+        }
+        try {
+            const result = await this.oauth2Model.checkLogin(username, password);
+            return 'error' in result ? null : result.user;
+        }
+        catch (error) {
+            this.log.error(`Cannot check the password of "${username}": ${error}`);
+            return null;
+        }
+    }
     detectUser = (req, res, next) => {
         if (this.config.auth) {
             // Try to extract user name from query or access token
             if (req.query?.user && req.query.pass) {
                 // Check user and password
-                void this.checkPassword(req.query.user, req.query.pass, (res, user) => {
-                    if (res) {
-                        // Store it
-                        req.user = user.startsWith(`system.adapter.`) ? user : `system.adapter.${user}`;
+                void this.checkLogin(req.query.user, req.query.pass).then(loggedIn => {
+                    if (loggedIn) {
+                        req.user = `system.user.${loggedIn}`;
                     }
                     next();
                 });
@@ -160,10 +184,9 @@ class SocketIoAdapter extends adapter_core_1.Adapter {
                 const user = parts.shift();
                 const pass = parts.join(':');
                 if (user && pass) {
-                    void this.checkPassword(user, pass, (res, user) => {
-                        if (res) {
-                            // Store it
-                            req.user = user.startsWith(`system.adapter.`) ? user : `system.adapter.${user}`;
+                    void this.checkLogin(user, pass).then(loggedIn => {
+                        if (loggedIn) {
+                            req.user = `system.user.${loggedIn}`;
                         }
                         next();
                     });
@@ -269,7 +292,7 @@ class SocketIoAdapter extends adapter_core_1.Adapter {
                         this.server.app.use(express_1.default.urlencoded({ extended: true }));
                         this.server.app.use(express_1.default.json());
                         // Activate OAuth2 server
-                        (0, webserver_1.createOAuth2Server)(this, {
+                        this.oauth2Model = (0, webserver_1.createOAuth2Server)(this, {
                             app: this.server.app,
                             secure: this.config.secure,
                             accessLifetime: parseInt(this.config.ttl, 10) || 3600,

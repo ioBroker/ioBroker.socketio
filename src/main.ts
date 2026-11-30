@@ -9,7 +9,7 @@ import socketio from 'socket.io';
 import cookieParser from 'cookie-parser';
 
 import { Adapter, type AdapterOptions, commonTools, EXIT_CODES } from '@iobroker/adapter-core'; // Get common adapter utils
-import { WebServer, createOAuth2Server } from '@iobroker/webserver';
+import { WebServer, createOAuth2Server, type OAuth2Model } from '@iobroker/webserver';
 import type { SocketIoOptions, SocketSettings, Store } from '@iobroker/socket-classes';
 import { SocketIO } from '@iobroker/socketio-server';
 
@@ -46,6 +46,8 @@ export class SocketIoAdapter extends Adapter {
     private store: Store | null = null;
     private secret = 'Zgfr56gFe87jJOM';
     private certificates: ioBroker.Certificates | undefined;
+    /** Model of the OAuth2 server, only with authentication */
+    private oauth2Model: OAuth2Model | null = null;
 
     public constructor(options: Partial<AdapterOptions> = {}) {
         super({
@@ -96,22 +98,40 @@ export class SocketIoAdapter extends Adapter {
         this.server?.io?.publishInstanceMessageAll(obj.from, obj.message.m, obj.message.s, obj.message.d);
     }
 
+    /**
+     * Check the user and the password from the URL or from basic authentication.
+     *
+     * Uses the check of the OAuth2 server, so wrong passwords are counted together with the login page, and a
+     * user with two-factor authentication cannot log in with the password alone.
+     *
+     * @param username name or ID of the user
+     * @param password the password
+     * @returns the user without `system.user.`, or null if the login failed
+     */
+    private async checkLogin(username: string, password: string): Promise<string | null> {
+        if (!this.oauth2Model) {
+            return null;
+        }
+        try {
+            const result = await this.oauth2Model.checkLogin(username, password);
+            return 'error' in result ? null : result.user;
+        } catch (error) {
+            this.log.error(`Cannot check the password of "${username}": ${error as Error}`);
+            return null;
+        }
+    }
+
     detectUser = (req: Request, res: Response, next: NextFunction): void => {
         if (this.config.auth) {
             // Try to extract user name from query or access token
             if (req.query?.user && req.query.pass) {
                 // Check user and password
-                void this.checkPassword(
-                    req.query.user as string,
-                    req.query.pass as string,
-                    (res: boolean, user: string): void => {
-                        if (res) {
-                            // Store it
-                            req.user = user.startsWith(`system.adapter.`) ? user : `system.adapter.${user}`;
-                        }
-                        next();
-                    },
-                );
+                void this.checkLogin(req.query.user as string, req.query.pass as string).then(loggedIn => {
+                    if (loggedIn) {
+                        req.user = `system.user.${loggedIn}`;
+                    }
+                    next();
+                });
                 return;
             } else if (req.query?.token || req.headers.authorization?.startsWith('Bearer ')) {
                 const accessToken = (req.query?.token as string) || req.headers.authorization?.split(' ')[1];
@@ -145,10 +165,9 @@ export class SocketIoAdapter extends Adapter {
                 const user = parts.shift();
                 const pass = parts.join(':');
                 if (user && pass) {
-                    void this.checkPassword(user, pass, (res: boolean, user: string): void => {
-                        if (res) {
-                            // Store it
-                            req.user = user.startsWith(`system.adapter.`) ? user : `system.adapter.${user}`;
+                    void this.checkLogin(user, pass).then(loggedIn => {
+                        if (loggedIn) {
+                            req.user = `system.user.${loggedIn}`;
                         }
                         next();
                     });
@@ -262,7 +281,7 @@ export class SocketIoAdapter extends Adapter {
                             this.server.app.use(express.json());
 
                             // Activate OAuth2 server
-                            createOAuth2Server(this, {
+                            this.oauth2Model = createOAuth2Server(this, {
                                 app: this.server.app,
                                 secure: this.config.secure,
                                 accessLifetime: parseInt(this.config.ttl as string, 10) || 3600,
