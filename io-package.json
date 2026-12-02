@@ -16,17 +16,17 @@
       "zh-cn": "socket.io"
     },
     "desc": {
-      "en": "This adapter allows to communicate different web applications with ioBroker",
-      "de": "Dieser Adapter ermöglicht die Kommunikation verschiedener Web-Anwendungen mit ioBroker",
-      "ru": "Этот адаптер позволяет соединяться различным веб-приложениям с ioBroker",
-      "pt": "Este adaptador permite comunicar diferentes aplicativos da web com ioBroker",
-      "nl": "Met deze adapter kunt u verschillende webtoepassingen communiceren met ioBroker",
-      "fr": "Cet adaptateur permet de communiquer différentes applications web avec ioBroker",
-      "it": "Questo adattatore consente di comunicare diverse applicazioni Web con ioBroker",
-      "es": "Este adaptador permite comunicar diferentes aplicaciones web con ioBroker",
-      "pl": "Ten adapter umożliwia komunikację z różnymi aplikacjami WWW za pomocą ioBroker",
-      "uk": "Цей адаптер дозволяє спілкуватися різним веб-додаткам з ioBroker",
-      "zh-cn": "该适配器允许与ioBroker通信不同的Web应用程序"
+      "en": "DEPRECATED (use ws): This adapter allows to communicate different web applications with ioBroker",
+      "de": "VERALTET (ws benutzen): Dieser Adapter ermöglicht die Kommunikation verschiedener Web-Anwendungen mit ioBroker",
+      "ru": "УСТАРЕЛ (используйте ws): Этот адаптер позволяет соединяться различным веб-приложениям с ioBroker",
+      "pt": "OBSOLETO (use ws): Este adaptador permite comunicar diferentes aplicativos da web com ioBroker",
+      "nl": "VEROUDERD (gebruik ws): Met deze adapter kunt u verschillende webtoepassingen communiceren met ioBroker",
+      "fr": "OBSOLÈTE (utilisez ws) : Cet adaptateur permet de communiquer différentes applications web avec ioBroker",
+      "it": "DEPRECATO (usare ws): Questo adattatore consente di comunicare diverse applicazioni Web con ioBroker",
+      "es": "OBSOLETO (use ws): Este adaptador permite comunicar diferentes aplicaciones web con ioBroker",
+      "pl": "PRZESTARZAŁY (użyj ws): Ten adapter umożliwia komunikację z różnymi aplikacjami WWW za pomocą ioBroker",
+      "uk": "ЗАСТАРІЛИЙ (використовуйте ws): Цей адаптер дозволяє спілкуватися різним веб-додаткам з ioBroker",
+      "zh-cn": "已弃用（请使用 ws）：该适配器允许与ioBroker通信不同的Web应用程序"
     },
     "news": {
       "9.1.0": {

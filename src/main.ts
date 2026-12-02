@@ -373,6 +373,9 @@ export class SocketIoAdapter extends Adapter {
     }
 
     async main(): Promise<void> {
+        this.log.warn(
+            'This adapter is deprecated: socket.io is no longer supported by ioBroker. Please use the adapter "ws" instead (web 10 has its own socket and no longer uses this instance).',
+        );
         if (this.config.auth) {
             // Generate secret for session manager
             const systemConfig = await this.getForeignObjectAsync('system.config');

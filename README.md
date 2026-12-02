@@ -6,6 +6,12 @@
 
 [![NPM](https://nodei.co/npm/iobroker.socketio.png?downloads=true)](https://nodei.co/npm/iobroker.socketio/)
 
+> [!WARNING]
+> **Deprecated.** socket.io is no longer supported by ioBroker, and this adapter is not developed further. It will be
+> removed from the repository. Use the adapter [ws](https://github.com/ioBroker/ioBroker.ws) (pure web sockets)
+> instead: its client has the API of socket.io. The web adapter has its own socket since version 10 and no longer
+> uses a socketio instance.
+
 This adapter is used by WEB applications and adapters to communicate with ioBroker using websockets and the socket.io protocol.
 
 **Important Note: Since v4.0 of this adapter, pure Websockets are used exclusively! Socket.io is no longer implemented by the socket.io library but simulated via pure WebSockets!**
@@ -80,6 +86,9 @@ Smaller values (e.g. 10000 and 5000) detect it sooner, at the cost of one ping p
 -->
 
 ## Changelog
+### **WORK IN PROGRESS**
+* (@GermanBluefox) Deprecated: socket.io is no longer supported by ioBroker, and this adapter is not developed further. Use the adapter ws instead; web 10 has its own socket and no longer uses a socketio instance. The adapter warns about it in the log at start
+
 ### 9.1.0 (2026-11-30)
 * (@AlanSRU) Added the settings *Ping interval* and *Ping timeout* of socket.io (defaults unchanged: 120000/30000 ms), see ioBroker/socketio-package#25
 * (@GermanBluefox) Improved authentication
