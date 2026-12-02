@@ -17,6 +17,8 @@ export default [
             'build/*',
             'example/*',
             'test/*',
+            // the ioBroker installation of the tests: after a test run, linting it takes for ever
+            'tmp/**',
             'eslint.config.mjs',
             'prettier.config.mjs'
         ],
