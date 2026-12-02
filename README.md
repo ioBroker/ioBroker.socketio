@@ -86,7 +86,7 @@ Smaller values (e.g. 10000 and 5000) detect it sooner, at the cost of one ping p
 -->
 
 ## Changelog
-### **WORK IN PROGRESS**
+### 9.2.0 (2026-12-02)
 * (@GermanBluefox) Deprecated: socket.io is no longer supported by ioBroker, and this adapter is not developed further. Use the adapter ws instead; web 10 has its own socket and no longer uses a socketio instance. The adapter warns about it in the log at start
 
 ### 9.1.0 (2026-11-30)
@@ -105,11 +105,6 @@ Smaller values (e.g. 10000 and 5000) detect it sooner, at the cost of one ping p
 
 ### 8.0.2 (2026-08-31)
 * (@GermanBluefox) Updated packages
-
-### 8.0.1 (2026-06-20)
-* (@GermanBluefox) Updated packages
-* (@GermanBluefox) Moved socketio server classes to a separate package
-* (@GermanBluefox) A minimal node.js version is 20
 
 [Older changelogs can be found there](CHANGELOG_OLD.md)
 

@@ -1,4 +1,9 @@
 # Older changes
+## 8.0.1 (2026-06-20)
+* (@GermanBluefox) Updated packages
+* (@GermanBluefox) Moved socketio server classes to a separate package
+* (@GermanBluefox) A minimal node.js version is 20
+
 ## 7.1.3 (2026-04-13)
 * (@GermanBluefox) Fixed possible problems
 * (@GermanBluefox) Updated packages

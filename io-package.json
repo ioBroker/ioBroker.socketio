@@ -1,7 +1,7 @@
 {
   "common": {
     "name": "socketio",
-    "version": "9.1.0",
+    "version": "9.2.0",
     "titleLang": {
       "en": "socket.io",
       "de": "socket.io",
@@ -29,6 +29,19 @@
       "zh-cn": "已弃用（请使用 ws）：该适配器允许与ioBroker通信不同的Web应用程序"
     },
     "news": {
+      "9.2.0": {
+        "en": "Deprecated: socket.io is no longer supported by ioBroker, and this adapter is not developed further. Use the adapter ws instead; web 10 has its own socket and no longer uses a socketio instance. The adapter warns about it in the log at start",
+        "de": "Veraltet: ioBroker unterstützt socket.io nicht mehr und dieser Adapter wird nicht weiterentwickelt. Verwenden Sie den Adapter ws. Web 10 hat einen eigenen Socket und keine Socket.io mehr. Der Adapter warnt zu Beginn im Log davor",
+        "ru": "Устарело: socket.io больше не поддерживается IOBroker, и этот адаптер не дорабатывается. Вместо этого используйте адаптер как: web 10 имеет собственный сокет и больше не использует экземпляр сокета. При запуске адаптер предупреждает об этом в журнале",
+        "pt": "Obsoleto: socket.io não é mais suportado pelo IOBroker e esse adaptador não é mais desenvolvido. Use o adaptador ws; a web 10 tem seu próprio soquete e não usa mais uma instância. O adaptador avisa no log no início",
+        "nl": "Verouderd: socket.io wordt niet langer ondersteund door IOBroker en deze adapter is niet verder ontwikkeld. Gebruik in plaats daarvan de adapter als; web 10 heeft een eigen socket en gebruikt niet langer een socket instance. De adapter waarschuwt hiervoor in het logboek bij het begin",
+        "fr": "Obsolète : socket.io n'est plus supporté par IOBroker et cet adaptateur n'a pas été développé. Utilisez plutôt l'adaptateur ws ; le Web 10 a son propre socket et n'en utilise plus. L'adaptateur en avertit dans le log au début",
+        "it": "Obsoleto: socket.io non è più supportato da IOBroker e questo adattatore non è più sviluppato. Usa invece l'adattatore ws; web 10 ha il suo socket e non usa più un'istanza socketio. L'adattatore lo avvisa nel log di avvio",
+        "es": "En desuso: ioBroker ya no admite socket.io y este adaptador no está desarrollado más. Utilice el adaptador ws en su lugar; la web 10 tiene su propio socket y ya no usa una instancia de SocketIO. El adaptador lo avisa en el log al principio",
+        "pl": "Przestarzałe: socket.io nie jest już obsługiwany przez iOBroker, a ten adapter nie jest dalej rozwijany. Zamiast tego użyj adaptera ws; web 10 ma własne gniazdo i nie używa już instancji socketio. Adapter ostrzega o tym w dzienniku na początku",
+        "uk": "Застарілий: socket.io більше не підтримується IObroker, і цей адаптер не розробляється далі. Замість цього використовуйте адаптер ws; web 10 має власний сокет і більше не використовує екземпляр socketio. Адаптер попереджає про це в журналі при старті",
+        "zh-cn": "已弃用：ioBroker 不再支持 socket.io，此适配器也没有进一步开发。改用适配器 ws；web 10 有自己的套接字，不再使用 socketio 实例。适配器启动时会在日志中发出警告"
+      },
       "9.1.0": {
         "en": "Added the settings *Ping interval* and *Ping timeout* of socket.io (defaults unchanged: 120000/30000 ms), see ioBroker/socketio-package#25\nImproved authentication\nUpdated packages",
         "de": "*Ping-Intervall* und *Ping-Timeout* von socket.io hinzugefügt (Standard: 120000/30000 ms), siehe ioBroker/SocketIO-Paket #25\nBessere Authentifizierung\nNeue Pakete",
@@ -106,19 +119,6 @@
         "pl": "Usunięto częste wyjście debugowania",
         "uk": "Вилучено часте дебвуг",
         "zh-cn": "删除频繁调试输出"
-      },
-      "7.0.7": {
-        "en": "Corrected the problem with the user rights\n",
-        "de": "Das Problem mit den Nutzerrechten korrigiert\n",
-        "ru": "Исправлена проблема с правами пользователя\n",
-        "pt": "Corrigido o problema com os direitos do usuário\n",
-        "nl": "Het probleem met de gebruikersrechten verhelpen\n",
-        "fr": "Correction du problème des droits d'utilisateur\n",
-        "it": "Corretto il problema con i diritti dell'utente\n",
-        "es": "Corregido el problema con los derechos del usuario\n",
-        "pl": "Naprawiono problem z prawami użytkownika\n",
-        "uk": "Виправлено проблему з правами користувачів\n",
-        "zh-cn": "纠正了用户权利的问题\n"
       }
     },
     "authors": [
