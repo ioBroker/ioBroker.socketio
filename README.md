@@ -86,7 +86,7 @@ Smaller values (e.g. 10000 and 5000) detect it sooner, at the cost of one ping p
 -->
 
 ## Changelog
-### **WORK IN PROGRESS**
+### 9.3.0 (2026-12-28)
 * (@GermanBluefox) Updated `@iobroker/socket-classes` to 2.14.3: improved the check of the login and of the rights of users without administrator rights
 * (@GermanBluefox) Sessions end when the user is disabled or deleted or gets a new password
 * (@GermanBluefox) Updated packages
@@ -106,9 +106,6 @@ Smaller values (e.g. 10000 and 5000) detect it sooner, at the cost of one ping p
 
 ### 9.0.0 (2026-09-24)
 * (iobroker-bot) Adapter requires node.js >= 22 now.
-* (@GermanBluefox) Updated packages
-
-### 8.0.2 (2026-08-31)
 * (@GermanBluefox) Updated packages
 
 [Older changelogs can be found there](CHANGELOG_OLD.md)

@@ -1,4 +1,7 @@
 # Older changes
+## 8.0.2 (2026-08-31)
+* (@GermanBluefox) Updated packages
+
 ## 8.0.1 (2026-06-20)
 * (@GermanBluefox) Updated packages
 * (@GermanBluefox) Moved socketio server classes to a separate package

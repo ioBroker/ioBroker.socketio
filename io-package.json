@@ -1,7 +1,7 @@
 {
   "common": {
     "name": "socketio",
-    "version": "9.2.0",
+    "version": "9.3.0",
     "titleLang": {
       "en": "socket.io",
       "de": "socket.io",
@@ -29,6 +29,19 @@
       "zh-cn": "已弃用（请使用 ws）：该适配器允许与ioBroker通信不同的Web应用程序"
     },
     "news": {
+      "9.3.0": {
+        "en": "Updated `@iobroker/socket-classes` to 2.14.3: improved the check of the login and of the rights of users without administrator rights\nSessions end when the user is disabled or deleted or gets a new password\nUpdated packages",
+        "de": "`@iobroker/socket-classes` auf 2.14.3 aktualisiert: Anmeldung und Rechte von Benutzern ohne Administratorrechte werden besser geprüft\nSitzungen enden, wenn der Benutzer deaktiviert oder gelöscht wird oder ein neues Passwort bekommt\nPakete aktualisiert",
+        "ru": "`@iobroker/socket-classes` обновлён до 2.14.3: улучшена проверка входа и прав пользователей без прав администратора\nСеансы завершаются, если пользователь отключён, удалён или получил новый пароль\nОбновлены пакеты",
+        "pt": "`@iobroker/socket-classes` atualizado para 2.14.3: melhor verificação do login e dos direitos dos utilizadores sem direitos de administrador\nAs sessões terminam quando o utilizador é desativado, eliminado ou recebe uma nova palavra-passe\nPacotes atualizados",
+        "nl": "`@iobroker/socket-classes` bijgewerkt naar 2.14.3: betere controle van de aanmelding en de rechten van gebruikers zonder beheerdersrechten\nSessies eindigen wanneer de gebruiker wordt uitgeschakeld, verwijderd of een nieuw wachtwoord krijgt\nPakketten bijgewerkt",
+        "fr": "`@iobroker/socket-classes` mis à jour vers 2.14.3 : meilleur contrôle de la connexion et des droits des utilisateurs sans droits d'administrateur\nLes sessions se terminent lorsque l'utilisateur est désactivé, supprimé ou reçoit un nouveau mot de passe\nPaquets mis à jour",
+        "it": "`@iobroker/socket-classes` aggiornato a 2.14.3: migliorato il controllo dell'accesso e dei diritti degli utenti senza diritti di amministratore\nLe sessioni terminano quando l'utente viene disattivato, eliminato o riceve una nuova password\nPacchetti aggiornati",
+        "es": "`@iobroker/socket-classes` actualizado a 2.14.3: mejor comprobación del inicio de sesión y de los derechos de los usuarios sin derechos de administrador\nLas sesiones terminan cuando el usuario se desactiva, se elimina o recibe una nueva contraseña\nPaquetes actualizados",
+        "pl": "Zaktualizowano `@iobroker/socket-classes` do 2.14.3: lepsze sprawdzanie logowania i uprawnień użytkowników bez praw administratora\nSesje kończą się, gdy użytkownik zostanie wyłączony, usunięty lub otrzyma nowe hasło\nZaktualizowano pakiety",
+        "uk": "`@iobroker/socket-classes` оновлено до 2.14.3: покращено перевірку входу та прав користувачів без прав адміністратора\nСеанси завершуються, якщо користувача вимкнено, видалено або він отримав новий пароль\nОновлено пакети",
+        "zh-cn": "`@iobroker/socket-classes` 更新到 2.14.3：改进了对登录和无管理员权限用户的权限检查\n用户被禁用、删除或更改密码后，会话将结束\n更新了软件包"
+      },
       "9.2.0": {
         "en": "Deprecated: socket.io is no longer supported by ioBroker, and this adapter is not developed further. Use the adapter ws instead; web 10 has its own socket and no longer uses a socketio instance. The adapter warns about it in the log at start",
         "de": "Veraltet: ioBroker unterstützt socket.io nicht mehr und dieser Adapter wird nicht weiterentwickelt. Verwenden Sie den Adapter ws. Web 10 hat einen eigenen Socket und keine Socket.io mehr. Der Adapter warnt zu Beginn im Log davor",
@@ -106,19 +119,6 @@
         "pl": "Naprawiono ewentualne problemy\nAktualizacja pakietów",
         "uk": "Виправлено можливі проблеми\nОновлені пакети",
         "zh-cn": "可能出现的问题\n更新软件包"
-      },
-      "7.0.8": {
-        "en": "Removed the frequent debug output",
-        "de": "Entfernen der häufigen Debug-Ausgabe",
-        "ru": "Снят частый вывод отладки",
-        "pt": "Removido a saída de depuração frequente",
-        "nl": "De frequente debug-uitvoer is verwijderd",
-        "fr": "Supprimé la sortie de débogage fréquente",
-        "it": "Rimozione dell'uscita di debug frequente",
-        "es": "Eliminar la producción de depuración frecuente",
-        "pl": "Usunięto częste wyjście debugowania",
-        "uk": "Вилучено часте дебвуг",
-        "zh-cn": "删除频繁调试输出"
       }
     },
     "authors": [
