@@ -88,6 +88,8 @@ Smaller values (e.g. 10000 and 5000) detect it sooner, at the cost of one ping p
 ## Changelog
 ### **WORK IN PROGRESS**
 * (@GermanBluefox) Updated `@iobroker/socket-classes` to 2.14.3: improved the check of the login and of the rights of users without administrator rights
+* (@GermanBluefox) Sessions end when the user is disabled or deleted or gets a new password
+* (@GermanBluefox) Updated packages
 
 ### 9.2.0 (2026-12-02)
 * (@GermanBluefox) Deprecated: socket.io is no longer supported by ioBroker, and this adapter is not developed further. Use the adapter ws instead; web 10 has its own socket and no longer uses a socketio instance. The adapter warns about it in the log at start
