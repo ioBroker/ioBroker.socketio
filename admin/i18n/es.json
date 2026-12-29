@@ -26,5 +26,7 @@
   "Ping interval": "Intervalo de ping",
   "Ping timeout": "Tiempo de espera del ping",
   "ms": "ms",
-  "ping_help": "ms. Qué tan rápido se detecta una conexión perdida; valores más pequeños la detectan antes, p. ej. tras un failover. Predeterminado 120000 / 30000"
+  "ping_help": "ms. Qué tan rápido se detecta una conexión perdida; valores más pequeños la detectan antes, p. ej. tras un failover. Predeterminado 120000 / 30000",
+  "Allowed addresses for the login": "Direcciones permitidas para el inicio de sesión",
+  "loginOrigins_help": "Páginas web en otros servidores que reciben un token de acceso tras iniciar sesión, por ejemplo https://visu.example.com. Las páginas de este host siempre están permitidas."
 }

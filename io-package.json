@@ -177,6 +177,7 @@
     "secure": false,
     "bind": "0.0.0.0",
     "ttl": 3600,
+    "loginOrigins": [],
     "certPublic": "",
     "certPrivate": "",
     "certChained": "",

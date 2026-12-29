@@ -26,5 +26,7 @@
   "Ping interval": "Intervalle de ping",
   "Ping timeout": "Délai d'attente du ping",
   "ms": "ms",
-  "ping_help": "ms. Rapidité de détection d'une connexion perdue ; des valeurs plus petites la détectent plus tôt, p. ex. après un basculement. Par défaut 120000 / 30000"
+  "ping_help": "ms. Rapidité de détection d'une connexion perdue ; des valeurs plus petites la détectent plus tôt, p. ex. après un basculement. Par défaut 120000 / 30000",
+  "Allowed addresses for the login": "Adresses autorisées pour la connexion",
+  "loginOrigins_help": "Pages web d'autres serveurs qui reçoivent un jeton d'accès après la connexion, par exemple https://visu.example.com. Les pages de cet hôte sont toujours autorisées."
 }

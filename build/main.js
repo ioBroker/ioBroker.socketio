@@ -46,6 +46,7 @@ const cookie_parser_1 = __importDefault(require("cookie-parser"));
 const adapter_core_1 = require("@iobroker/adapter-core"); // Get common adapter utils
 const webserver_1 = require("@iobroker/webserver");
 const socketio_server_1 = require("@iobroker/socketio-server");
+const loginOrigins_1 = require("./lib/loginOrigins");
 /** Smallest accepted ping value in ms, so that a too small value does not cause permanent reconnects */
 const MIN_PING_MS = 1000;
 /**
@@ -67,6 +68,8 @@ class SocketIoAdapter extends adapter_core_1.Adapter {
     socketIoFile;
     store = null;
     secret = 'Zgfr56gFe87jJOM';
+    /** Pages on other servers that get an access token after the login */
+    loginOrigins = [];
     certificates;
     /** Model of the OAuth2 server, only with authentication */
     oauth2Model = null;
@@ -229,7 +232,9 @@ class SocketIoAdapter extends adapter_core_1.Adapter {
         else if (url === '/auth') {
             // User can ask server if authentication enabled
             res.setHeader('Content-Type', 'application/json');
-            res.json({ auth: this.config.auth });
+            res.json(
+            // the login page needs the allowed addresses
+            this.config.auth ? { auth: true, loginOrigins: this.loginOrigins } : { auth: this.config.auth });
         }
         else if (this.config.auth && (!url || url === '/' || url === '/login.html' || url === '/login')) {
             res.setHeader('Content-Type', 'text/html');
@@ -370,6 +375,11 @@ class SocketIoAdapter extends adapter_core_1.Adapter {
     async main() {
         this.log.warn('This adapter is deprecated: socket.io is no longer supported by ioBroker. Please use the adapter "ws" instead (web 10 has its own socket and no longer uses this instance).');
         if (this.config.auth) {
+            const { origins, invalid } = (0, loginOrigins_1.parseLoginOrigins)(this.config.loginOrigins);
+            this.loginOrigins = origins;
+            if (invalid.length) {
+                this.log.warn(`Allowed addresses for the login: ${invalid.join(', ')} ignored. An address looks like https://visu.example.com`);
+            }
             // Generate secret for session manager
             const systemConfig = await this.getForeignObjectAsync('system.config');
             if (systemConfig) {
