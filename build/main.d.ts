@@ -7,6 +7,8 @@ export declare class SocketIoAdapter extends Adapter {
     private readonly socketIoFile;
     private store;
     private secret;
+    /** Pages on other servers that get an access token after the login */
+    private loginOrigins;
     private certificates;
     /** Model of the OAuth2 server, only with authentication */
     private oauth2Model;

@@ -26,5 +26,7 @@
   "Ping interval": "Ping 间隔",
   "Ping timeout": "Ping 超时",
   "ms": "毫秒",
-  "ping_help": "毫秒。检测连接丢失的速度；较小的值可更早检测到，例如在故障切换后。默认 120000 / 30000"
+  "ping_help": "毫秒。检测连接丢失的速度；较小的值可更早检测到，例如在故障切换后。默认 120000 / 30000",
+  "Allowed addresses for the login": "允许的登录地址",
+  "loginOrigins_help": "登录后可获得访问令牌的其他服务器上的网页，例如 https://visu.example.com。此主机上的页面始终允许。"
 }

@@ -26,5 +26,7 @@
   "Ping interval": "Ping-interval",
   "Ping timeout": "Ping-time-out",
   "ms": "ms",
-  "ping_help": "ms. Hoe snel een verbroken verbinding wordt gedetecteerd; kleinere waarden detecteren dit eerder, bijv. na een failover. Standaard 120000 / 30000"
+  "ping_help": "ms. Hoe snel een verbroken verbinding wordt gedetecteerd; kleinere waarden detecteren dit eerder, bijv. na een failover. Standaard 120000 / 30000",
+  "Allowed addresses for the login": "Toegestane adressen voor het inloggen",
+  "loginOrigins_help": "Webpagina's op andere servers die na het inloggen een toegangstoken krijgen, bijv. https://visu.example.com. Pagina's op deze host zijn altijd toegestaan."
 }

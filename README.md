@@ -80,12 +80,22 @@ You can set the option *Force Web-Sockets* to force using only web-sockets trans
 With the defaults, a client may show frozen values for up to 2.5 minutes after the server is gone, e.g. after a failover to another host.
 Smaller values (e.g. 10000 and 5000) detect it sooner, at the cost of one ping per client per interval. Values below 1000 ms are raised to 1000 ms.
 
+## Login for pages on other servers
+With authentication, a page can send the user to the login page of this adapter: `http://IP:8084/login?href=URL_OF_THE_PAGE`.
+After the login, the page is opened with an access token in the URL (`?token=...`).
+
+Only pages on the same host get a token, on every port. The address of a page on another server must be added in the settings of the instance under *Allowed addresses for the login*, e.g. `https://visu.example.com`.
+This is also required for a page on `localhost`, e.g. during development: `http://localhost:3000`.
+
 <!--
 	Placeholder for the next version (at the beginning of the line):
 	### **WORK IN PROGRESS**
 -->
 
 ## Changelog
+### **WORK IN PROGRESS**
+* (@GermanBluefox) After the login, pages on other servers get an access token only if their address is allowed in the settings of the instance
+
 ### 9.3.1 (2026-12-29)
 * (@GermanBluefox) Updated the login page: it asks for the code of the two-factor authentication, and after the login it opens web pages only
 

@@ -14,6 +14,7 @@ import type { SocketIoOptions, SocketSettings, Store } from '@iobroker/socket-cl
 import { SocketIO } from '@iobroker/socketio-server';
 
 import type { SocketIoAdapterConfig } from './types';
+import { parseLoginOrigins } from './lib/loginOrigins';
 
 type Server = HttpServer | HttpsServer;
 
@@ -45,6 +46,8 @@ export class SocketIoAdapter extends Adapter {
     private readonly socketIoFile: string;
     private store: Store | null = null;
     private secret = 'Zgfr56gFe87jJOM';
+    /** Pages on other servers that get an access token after the login */
+    private loginOrigins: string[] = [];
     private certificates: ioBroker.Certificates | undefined;
     /** Model of the OAuth2 server, only with authentication */
     private oauth2Model: OAuth2Model | null = null;
@@ -211,7 +214,10 @@ export class SocketIoAdapter extends Adapter {
         } else if (url === '/auth') {
             // User can ask server if authentication enabled
             res.setHeader('Content-Type', 'application/json');
-            res.json({ auth: this.config.auth });
+            res.json(
+                // the login page needs the allowed addresses
+                this.config.auth ? { auth: true, loginOrigins: this.loginOrigins } : { auth: this.config.auth },
+            );
         } else if (this.config.auth && (!url || url === '/' || url === '/login.html' || url === '/login')) {
             res.setHeader('Content-Type', 'text/html');
             res.send(readFileSync(`${__dirname}/../public/index.html`));
@@ -377,6 +383,14 @@ export class SocketIoAdapter extends Adapter {
             'This adapter is deprecated: socket.io is no longer supported by ioBroker. Please use the adapter "ws" instead (web 10 has its own socket and no longer uses this instance).',
         );
         if (this.config.auth) {
+            const { origins, invalid } = parseLoginOrigins(this.config.loginOrigins);
+            this.loginOrigins = origins;
+            if (invalid.length) {
+                this.log.warn(
+                    `Allowed addresses for the login: ${invalid.join(', ')} ignored. An address looks like https://visu.example.com`,
+                );
+            }
+
             // Generate secret for session manager
             const systemConfig = await this.getForeignObjectAsync('system.config');
             if (systemConfig) {

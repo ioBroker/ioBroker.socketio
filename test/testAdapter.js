@@ -23,6 +23,21 @@ async function getPage(user, pass) {
     return res.text();
 }
 
+const PORT = require('../io-package.json').native.port;
+
+/** Wait until the adapter answers on its port */
+async function waitForServer() {
+    for (let i = 0; i < 30; i++) {
+        try {
+            await fetch(`http://127.0.0.1:${PORT}/auth`);
+            return;
+        } catch {
+            await new Promise(resolve => setTimeout(resolve, 500));
+        }
+    }
+    throw new Error(`Nothing answers on port ${PORT}`);
+}
+
 function checkConnectionOfAdapter(cb, counter) {
     counter = counter || 0;
     console.log(`Try check #${counter}`);
@@ -54,6 +69,7 @@ describe(`Test ${adapterShortName} adapter`, function () {
             config.native.pingInterval = 10000;
             config.native.pingTimeout = '5000'; // admin may store a string
             config.native.auth = true;
+            config.native.loginOrigins = ['https://Visu.example.com/page', 'visu.example.com'];
 
             await setup.setAdapterConfig(config.common, config.native);
 
@@ -122,6 +138,13 @@ describe(`Test ${adapterShortName} adapter`, function () {
         expect(await getPage('admin', ADMIN_PASSWORD)).to.be.equal(EXAMPLE_PAGE);
     });
     /**/
+
+    it(`Test ${adapterShortName} adapter: tells the login page the allowed addresses`, async function () {
+        this.timeout(20000);
+        await waitForServer();
+        const res = await fetch(`http://127.0.0.1:${PORT}/auth`);
+        expect(await res.json()).to.deep.equal({ auth: true, loginOrigins: ['https://visu.example.com'] });
+    });
 
     /*
     PUT YOUR OWN TESTS HERE USING

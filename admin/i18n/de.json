@@ -26,5 +26,7 @@
   "Ping interval": "Ping-Intervall",
   "Ping timeout": "Ping-Timeout",
   "ms": "ms",
-  "ping_help": "ms. Wie schnell eine verlorene Verbindung erkannt wird; kleinere Werte erkennen sie früher, z. B. nach einem Failover. Standard 120000 / 30000"
+  "ping_help": "ms. Wie schnell eine verlorene Verbindung erkannt wird; kleinere Werte erkennen sie früher, z. B. nach einem Failover. Standard 120000 / 30000",
+  "Allowed addresses for the login": "Erlaubte Adressen für den Login",
+  "loginOrigins_help": "Webseiten auf anderen Servern, die nach dem Login ein Zugriffstoken bekommen, z.B. https://visu.example.com. Seiten auf diesem Host sind immer erlaubt."
 }

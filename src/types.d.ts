@@ -4,6 +4,11 @@ export interface SocketIoAdapterConfig {
     secure: boolean;
     bind: string;
     ttl: number | string;
+    /**
+     * Addresses of web pages on other servers that get an access token after the login. Undefined for an instance
+     * that was created before this setting existed.
+     */
+    loginOrigins?: string[];
     certPublic: string;
     certPrivate: string;
     certChained: string;
