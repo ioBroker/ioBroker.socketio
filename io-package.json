@@ -1,7 +1,7 @@
 {
   "common": {
     "name": "socketio",
-    "version": "9.3.0",
+    "version": "9.3.1",
     "titleLang": {
       "en": "socket.io",
       "de": "socket.io",
@@ -29,6 +29,19 @@
       "zh-cn": "已弃用（请使用 ws）：该适配器允许与ioBroker通信不同的Web应用程序"
     },
     "news": {
+      "9.3.1": {
+        "en": "Updated the login page: it asks for the code of the two-factor authentication, and after the login it opens web pages only",
+        "de": "Login-Seite aktualisiert: Sie fragt den Code der Zwei-Faktor-Authentifizierung ab und öffnet nach der Anmeldung nur noch Webseiten",
+        "ru": "Обновлена страница входа: она запрашивает код двухфакторной аутентификации, а после входа открывает только веб-страницы",
+        "pt": "Página de login atualizada: pede o código da autenticação de dois fatores e, após o login, só abre páginas web",
+        "nl": "Aanmeldpagina bijgewerkt: ze vraagt om de code van de tweefactorauthenticatie en opent na het aanmelden alleen nog webpagina's",
+        "fr": "Page de connexion mise à jour : elle demande le code de l'authentification à deux facteurs et n'ouvre après la connexion que des pages web",
+        "it": "Pagina di accesso aggiornata: chiede il codice dell'autenticazione a due fattori e dopo l'accesso apre solo pagine web",
+        "es": "Página de inicio de sesión actualizada: pide el código de la autenticación de dos factores y, tras iniciar sesión, solo abre páginas web",
+        "pl": "Zaktualizowano stronę logowania: pyta o kod uwierzytelniania dwuskładnikowego, a po zalogowaniu otwiera tylko strony internetowe",
+        "uk": "Оновлено сторінку входу: вона запитує код двофакторної автентифікації, а після входу відкриває лише веб-сторінки",
+        "zh-cn": "更新了登录页面：会要求输入双重身份验证的验证码，登录后只打开网页"
+      },
       "9.3.0": {
         "en": "Updated `@iobroker/socket-classes` to 2.14.3: improved the check of the login and of the rights of users without administrator rights\nSessions end when the user is disabled or deleted or gets a new password\nUpdated packages",
         "de": "`@iobroker/socket-classes` auf 2.14.3 aktualisiert: Anmeldung und Rechte von Benutzern ohne Administratorrechte werden besser geprüft\nSitzungen enden, wenn der Benutzer deaktiviert oder gelöscht wird oder ein neues Passwort bekommt\nPakete aktualisiert",
@@ -106,19 +119,6 @@
         "pl": "Zaktualizowane pakiety\nPrzeniesiono klasy serwera socketio do osobnego pakietu\nMinimalna wersja node.js to 20",
         "uk": "Оновлені пакети\nКласи сервера Socketio перенесено в окремий пакет.\nМінімальна версія node.js — 20",
         "zh-cn": "更新包\n将 SocketIO 服务器类移至单独的包中\n最低 Node.js 版本要求为 20"
-      },
-      "7.1.3": {
-        "en": "Fixed possible problems\nUpdated packages",
-        "de": "Mögliche Probleme behoben\nAktualisierte Pakete",
-        "ru": "Исправлены возможные проблемы\nОбновленные пакеты",
-        "pt": "Corrigidos possíveis problemas\nPacotes atualizados",
-        "nl": "Vaste problemen\nBijgewerkte pakketten",
-        "fr": "Correction des problèmes éventuels\nPaquets mis à jour",
-        "it": "Problemi possibili risolti\nPacchetti aggiornati",
-        "es": "Problemas posibles fijos\nPaquetes actualizados",
-        "pl": "Naprawiono ewentualne problemy\nAktualizacja pakietów",
-        "uk": "Виправлено можливі проблеми\nОновлені пакети",
-        "zh-cn": "可能出现的问题\n更新软件包"
       }
     },
     "authors": [

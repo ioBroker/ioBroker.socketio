@@ -86,7 +86,7 @@ Smaller values (e.g. 10000 and 5000) detect it sooner, at the cost of one ping p
 -->
 
 ## Changelog
-### **WORK IN PROGRESS**
+### 9.3.1 (2026-12-29)
 * (@GermanBluefox) Updated the login page: it asks for the code of the two-factor authentication, and after the login it opens web pages only
 
 ### 9.3.0 (2026-12-28)
@@ -106,10 +106,6 @@ Smaller values (e.g. 10000 and 5000) detect it sooner, at the cost of one ping p
 * (@GermanBluefox) The listening port is reported to the registry of used resources of js-controller 8. Added `@iobroker/webserver` as a direct dependency
 * (@GermanBluefox) Admin 7.6.20+ is required. Added Ukrainian and missing translations. Compact mode no longer can exit the whole host process
 * (@GermanBluefox) Added `socket.io` as a direct dependency to fix the crash "socketClass is not a constructor" (#302)
-
-### 9.0.0 (2026-09-24)
-* (iobroker-bot) Adapter requires node.js >= 22 now.
-* (@GermanBluefox) Updated packages
 
 [Older changelogs can be found there](CHANGELOG_OLD.md)
 

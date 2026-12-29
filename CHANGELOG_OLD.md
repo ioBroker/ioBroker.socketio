@@ -1,4 +1,8 @@
 # Older changes
+## 9.0.0 (2026-09-24)
+* (iobroker-bot) Adapter requires node.js >= 22 now.
+* (@GermanBluefox) Updated packages
+
 ## 8.0.2 (2026-08-31)
 * (@GermanBluefox) Updated packages
 
