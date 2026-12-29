@@ -1,7 +1,7 @@
 {
   "common": {
     "name": "socketio",
-    "version": "9.3.1",
+    "version": "9.4.0",
     "titleLang": {
       "en": "socket.io",
       "de": "socket.io",
@@ -29,6 +29,19 @@
       "zh-cn": "已弃用（请使用 ws）：该适配器允许与ioBroker通信不同的Web应用程序"
     },
     "news": {
+      "9.4.0": {
+        "en": "After the login, pages on other servers get an access token only if their address is allowed in the settings of the instance",
+        "de": "Nach der Anmeldung bekommen Seiten auf anderen Servern nur dann ein Zugriffstoken, wenn ihre Adresse in den Einstellungen der Instanz erlaubt ist",
+        "ru": "После входа страницы на других серверах получают токен доступа, только если их адрес разрешён в настройках экземпляра",
+        "pt": "Após o login, as páginas noutros servidores só recebem um token de acesso se o seu endereço for permitido nas configurações da instância",
+        "nl": "Na het aanmelden krijgen pagina's op andere servers alleen een toegangstoken als hun adres is toegestaan in de instellingen van de instantie",
+        "fr": "Après la connexion, les pages d'autres serveurs ne reçoivent un jeton d'accès que si leur adresse est autorisée dans les paramètres de l'instance",
+        "it": "Dopo l'accesso, le pagine su altri server ricevono un token di accesso solo se il loro indirizzo è consentito nelle impostazioni dell'istanza",
+        "es": "Tras iniciar sesión, las páginas de otros servidores solo reciben un token de acceso si su dirección está permitida en la configuración de la instancia",
+        "pl": "Po zalogowaniu strony na innych serwerach otrzymują token dostępu tylko wtedy, gdy ich adres jest dozwolony w ustawieniach instancji",
+        "uk": "Після входу сторінки на інших серверах отримують токен доступу, лише якщо їхню адресу дозволено в налаштуваннях екземпляра",
+        "zh-cn": "登录后，其他服务器上的页面只有在实例设置中允许其地址时才会获得访问令牌"
+      },
       "9.3.1": {
         "en": "Updated the login page: it asks for the code of the two-factor authentication, and after the login it opens web pages only",
         "de": "Login-Seite aktualisiert: Sie fragt den Code der Zwei-Faktor-Authentifizierung ab und öffnet nach der Anmeldung nur noch Webseiten",
@@ -106,19 +119,6 @@
         "pl": "Adapter wymaga teraz node.js >= 22.\nZaktualizowane pakiety",
         "uk": "Тепер адаптер вимагає node.js >= 22.\nОновлені пакети",
         "zh-cn": "适配器现在需要 node.js >= 22。\n更新的软件包"
-      },
-      "8.0.1": {
-        "en": "Updated packages\nMoved socketio server classes to a separate package\nA minimal node.js version is 20",
-        "de": "Aktualisierte Pakete\nDie Socket.IO-Serverklassen wurden in ein separates Paket verschoben.\nEine minimale Node.js-Version ist 20.",
-        "ru": "Обновлены пакеты\nКлассы сервера socketio перенесены в отдельный пакет.\nМинимальная версия Node.js — 20.",
-        "pt": "Pacotes atualizados\nAs classes do servidor Socket.IO foram movidas para um pacote separado.\nA versão mínima do Node.js é 20.",
-        "nl": "Bijgewerkte pakketten\nDe Socket.IO-serverklassen zijn verplaatst naar een apart pakket.\nEen minimale Node.js-versie is 20.",
-        "fr": "Paquets mis à jour\nLes classes du serveur Socket.IO ont été déplacées vers un package séparé.\nUne version minimale de Node.js est 20",
-        "it": "Pacchetti aggiornati\nLe classi del server Socket.IO sono state spostate in un pacchetto separato.\nLa versione minima di Node.js è 20",
-        "es": "Paquetes actualizados\nSe han movido las clases del servidor socketio a un paquete separado.\nUna versión mínima de node.js es 20",
-        "pl": "Zaktualizowane pakiety\nPrzeniesiono klasy serwera socketio do osobnego pakietu\nMinimalna wersja node.js to 20",
-        "uk": "Оновлені пакети\nКласи сервера Socketio перенесено в окремий пакет.\nМінімальна версія node.js — 20",
-        "zh-cn": "更新包\n将 SocketIO 服务器类移至单独的包中\n最低 Node.js 版本要求为 20"
       }
     },
     "authors": [

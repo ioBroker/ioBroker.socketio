@@ -93,7 +93,7 @@ This is also required for a page on `localhost`, e.g. during development: `http:
 -->
 
 ## Changelog
-### **WORK IN PROGRESS**
+### 9.4.0 (2026-12-29)
 * (@GermanBluefox) After the login, pages on other servers get an access token only if their address is allowed in the settings of the instance
 
 ### 9.3.1 (2026-12-29)
@@ -111,11 +111,6 @@ This is also required for a page on `localhost`, e.g. during development: `http:
 * (@AlanSRU) Added the settings *Ping interval* and *Ping timeout* of socket.io (defaults unchanged: 120000/30000 ms), see ioBroker/socketio-package#25
 * (@GermanBluefox) Improved authentication
 * (@GermanBluefox) Updated packages
-
-### 9.0.2 (2026-10-13)
-* (@GermanBluefox) The listening port is reported to the registry of used resources of js-controller 8. Added `@iobroker/webserver` as a direct dependency
-* (@GermanBluefox) Admin 7.6.20+ is required. Added Ukrainian and missing translations. Compact mode no longer can exit the whole host process
-* (@GermanBluefox) Added `socket.io` as a direct dependency to fix the crash "socketClass is not a constructor" (#302)
 
 [Older changelogs can be found there](CHANGELOG_OLD.md)
 
