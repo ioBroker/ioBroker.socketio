@@ -140,6 +140,13 @@
     "type": "communication",
     "stopBeforeUpdate": true,
     "compact": true,
+    "redundancy": {
+      "supportedModes": [
+        "cold",
+        "warm"
+      ],
+      "mode": "warm"
+    },
     "stopTimeout": 5000,
     "declareUsedResources": true,
     "connectionType": "local",
