@@ -28,5 +28,9 @@
   "ms": "ms",
   "ping_help": "ms. Rapidité de détection d'une connexion perdue ; des valeurs plus petites la détectent plus tôt, p. ex. après un basculement. Par défaut 120000 / 30000",
   "Allowed addresses for the login": "Adresses autorisées pour la connexion",
-  "loginOrigins_help": "Pages web d'autres serveurs qui reçoivent un jeton d'accès après la connexion, par exemple https://visu.example.com. Les pages de cet hôte sont toujours autorisées."
+  "loginOrigins_help": "Pages web d'autres serveurs qui reçoivent un jeton d'accès après la connexion, par exemple https://visu.example.com. Les pages de cet hôte sont toujours autorisées.",
+  "Warning!": "Avertissement !",
+  "Unsecure_Auth": "Le mot de passe est envoyé non chiffré via une connexion non sécurisée. Pour protéger les mots de passe, activer la connexion sécurisée (HTTPS) !",
+  "Ignore warning": "Ignorer l'avertissement",
+  "Disable authentication": "Désactiver l'authentification"
 }

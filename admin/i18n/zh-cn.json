@@ -28,5 +28,9 @@
   "ms": "毫秒",
   "ping_help": "毫秒。检测连接丢失的速度；较小的值可更早检测到，例如在故障切换后。默认 120000 / 30000",
   "Allowed addresses for the login": "允许的登录地址",
-  "loginOrigins_help": "登录后可获得访问令牌的其他服务器上的网页，例如 https://visu.example.com。此主机上的页面始终允许。"
+  "loginOrigins_help": "登录后可获得访问令牌的其他服务器上的网页，例如 https://visu.example.com。此主机上的页面始终允许。",
+  "Warning!": "警告！",
+  "Unsecure_Auth": "密码正通过不安全的连接以未加密方式发送。为保护密码，请启用安全连接（HTTPS）！",
+  "Ignore warning": "忽略警告",
+  "Disable authentication": "禁用身份验证"
 }

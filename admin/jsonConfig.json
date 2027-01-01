@@ -195,7 +195,12 @@
                     "style": {
                         "width": 200,
                         "height": 59
-                    }
+                    },
+                    "xs": 12,
+                    "sm": 12,
+                    "md": 12,
+                    "lg": 12,
+                    "xl": 12
                 },
                 "_link": {
                     "newLine": true,
@@ -205,18 +210,33 @@
                     "style": {
                         "fontSize": 16,
                         "marginBottom": 20
-                    }
+                    },
+                    "xs": 12,
+                    "sm": 12,
+                    "md": 12,
+                    "lg": 12,
+                    "xl": 12
                 },
                 "leEnabled": {
                     "newLine": true,
                     "type": "checkbox",
-                    "label": "Use Lets Encrypt certificates"
+                    "label": "Use Lets Encrypt certificates",
+                    "xs": 12,
+                    "sm": 12,
+                    "md": 12,
+                    "lg": 12,
+                    "xl": 12
                 },
                 "leUpdate": {
                     "newLine": true,
                     "type": "checkbox",
                     "hidden": "!data.leEnabled",
-                    "label": "Use this instance for automatic update"
+                    "label": "Use this instance for automatic update",
+                    "xs": 12,
+                    "sm": 12,
+                    "md": 12,
+                    "lg": 12,
+                    "xl": 12
                 },
                 "lePort": {
                     "newLine": true,

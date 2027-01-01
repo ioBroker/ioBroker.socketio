@@ -28,5 +28,9 @@
   "ms": "ms",
   "ping_help": "ms. Jak szybko wykrywane jest utracone połączenie; mniejsze wartości wykrywają je wcześniej, np. po przełączeniu awaryjnym. Domyślnie 120000 / 30000",
   "Allowed addresses for the login": "Dozwolone adresy dla logowania",
-  "loginOrigins_help": "Strony na innych serwerach, które po zalogowaniu otrzymują token dostępu, np. https://visu.example.com. Strony na tym hoście są zawsze dozwolone."
+  "loginOrigins_help": "Strony na innych serwerach, które po zalogowaniu otrzymują token dostępu, np. https://visu.example.com. Strony na tym hoście są zawsze dozwolone.",
+  "Warning!": "Ostrzeżenie!",
+  "Unsecure_Auth": "Hasło jest przesyłane bez szyfrowania przez niezabezpieczone połączenie. Aby chronić hasła, należy włączyć bezpieczne połączenie (HTTPS)!",
+  "Ignore warning": "Zignoruj ostrzeżenie",
+  "Disable authentication": "Wyłącz uwierzytelnianie"
 }

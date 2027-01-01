@@ -93,6 +93,12 @@ This is also required for a page on `localhost`, e.g. during development: `http:
 -->
 
 ## Changelog
+### **WORK IN PROGRESS**
+* (@GermanBluefox) Redundant pair of js-controller: supports the mode `warm`. The instance already runs on the second host and takes over within a few seconds
+* (@GermanBluefox) The warning of the unencrypted login in the settings is translated now
+* (@GermanBluefox) Updated packages (`@iobroker/adapter-core` 4.0)
+* (@GermanBluefox) Adapter requires node.js >= 22.22.2 now
+
 ### 9.4.0 (2026-12-29)
 * (@GermanBluefox) After the login, pages on other servers get an access token only if their address is allowed in the settings of the instance
 
@@ -118,4 +124,4 @@ This is also required for a page on `localhost`, e.g. during development: `http:
 
 The MIT License (MIT), see [LICENSE](LICENSE)
 
-Copyright (c) 2014-2026 @GermanBluefox <dogafox@gmail.com>
+Copyright (c) 2014-2027 @GermanBluefox <dogafox@gmail.com>

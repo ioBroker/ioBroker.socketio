@@ -28,5 +28,9 @@
   "ms": "ms",
   "ping_help": "ms. How fast a lost connection is detected; smaller values detect it sooner, e.g. after a failover. Default 120000 / 30000",
   "Allowed addresses for the login": "Allowed addresses for the login",
-  "loginOrigins_help": "Web pages on other servers that get an access token after the login, e.g. https://visu.example.com. Pages on this host are always allowed."
+  "loginOrigins_help": "Web pages on other servers that get an access token after the login, e.g. https://visu.example.com. Pages on this host are always allowed.",
+  "Warning!": "Warning!",
+  "Unsecure_Auth": "The password is sent unencrypted over an insecure connection. To protect your passwords, enable the secure connection (HTTPS)!",
+  "Ignore warning": "Ignore warning",
+  "Disable authentication": "Disable authentication"
 }
