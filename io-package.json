@@ -1,7 +1,7 @@
 {
   "common": {
     "name": "socketio",
-    "version": "9.4.0",
+    "version": "9.5.0",
     "titleLang": {
       "en": "socket.io",
       "de": "socket.io",
@@ -29,6 +29,19 @@
       "zh-cn": "已弃用（请使用 ws）：该适配器允许与ioBroker通信不同的Web应用程序"
     },
     "news": {
+      "9.5.0": {
+        "en": "Redundant pair of js-controller: supports the mode `warm`. The instance already runs on the second host and takes over within a few seconds\nThe warning of the unencrypted login in the settings is translated now\nUpdated packages (`@iobroker/adapter-core` 4.0)\nAdapter requires node.js >= 22.22.2 now",
+        "de": "Redundantes Paar von js-controller: unterstützt den Modus `warm`. Die Instanz läuft bereits auf dem zweiten Host und übernimmt innerhalb weniger Sekunden\nDie Warnung vor der unverschlüsselten Anmeldung in den Einstellungen ist jetzt übersetzt\nPakete aktualisiert (`@iobroker/adapter-core` 4.0)\nDer Adapter benötigt jetzt node.js >= 22.22.2",
+        "ru": "Резервированная пара js-controller: поддерживается режим `warm`. Экземпляр уже запущен на втором хосте и берёт работу на себя за несколько секунд\nПредупреждение о незашифрованном входе в настройках теперь переведено\nОбновлены пакеты (`@iobroker/adapter-core` 4.0)\nТеперь адаптеру требуется node.js >= 22.22.2",
+        "pt": "Par redundante do js-controller: suporta o modo `warm`. A instância já está em execução no segundo host e assume em poucos segundos\nO aviso sobre o login não criptografado nas configurações agora está traduzido\nPacotes atualizados (`@iobroker/adapter-core` 4.0)\nO adaptador agora requer node.js >= 22.22.2",
+        "nl": "Redundant paar van js-controller: ondersteunt de modus `warm`. De instantie draait al op de tweede host en neemt het binnen enkele seconden over\nDe waarschuwing voor de onversleutelde aanmelding in de instellingen is nu vertaald\nPakketten bijgewerkt (`@iobroker/adapter-core` 4.0)\nDe adapter vereist nu node.js >= 22.22.2",
+        "fr": "Paire redondante de js-controller : prend en charge le mode `warm`. L'instance fonctionne déjà sur le second hôte et prend le relais en quelques secondes\nL'avertissement concernant la connexion non chiffrée dans les paramètres est désormais traduit\nPaquets mis à jour (`@iobroker/adapter-core` 4.0)\nL'adaptateur nécessite désormais node.js >= 22.22.2",
+        "it": "Coppia ridondante di js-controller: supporta la modalità `warm`. L'istanza è già in esecuzione sul secondo host e subentra in pochi secondi\nL'avviso sull'accesso non crittografato nelle impostazioni è ora tradotto\nPacchetti aggiornati (`@iobroker/adapter-core` 4.0)\nL'adattatore ora richiede node.js >= 22.22.2",
+        "es": "Par redundante de js-controller: admite el modo `warm`. La instancia ya se ejecuta en el segundo host y toma el control en pocos segundos\nLa advertencia sobre el inicio de sesión sin cifrar en la configuración ahora está traducida\nPaquetes actualizados (`@iobroker/adapter-core` 4.0)\nEl adaptador ahora requiere node.js >= 22.22.2",
+        "pl": "Redundantna para js-controller: obsługa trybu `warm`. Instancja działa już na drugim hoście i przejmuje pracę w ciągu kilku sekund\nOstrzeżenie o nieszyfrowanym logowaniu w ustawieniach jest teraz przetłumaczone\nZaktualizowano pakiety (`@iobroker/adapter-core` 4.0)\nAdapter wymaga teraz node.js >= 22.22.2",
+        "uk": "Резервована пара js-controller: підтримується режим `warm`. Екземпляр уже працює на другому хості й переймає роботу за кілька секунд\nПопередження про незашифрований вхід у налаштуваннях тепер перекладено\nОновлено пакети (`@iobroker/adapter-core` 4.0)\nАдаптеру тепер потрібен node.js >= 22.22.2",
+        "zh-cn": "js-controller 冗余主机对：支持 `warm` 模式。实例已在第二台主机上运行，并在几秒钟内接管\n设置中关于未加密登录的警告现已翻译\n更新了软件包（`@iobroker/adapter-core` 4.0）\n适配器现在需要 node.js >= 22.22.2"
+      },
       "9.4.0": {
         "en": "After the login, pages on other servers get an access token only if their address is allowed in the settings of the instance",
         "de": "Nach der Anmeldung bekommen Seiten auf anderen Servern nur dann ein Zugriffstoken, wenn ihre Adresse in den Einstellungen der Instanz erlaubt ist",
@@ -106,19 +119,6 @@
         "pl": "Port odsłuchiwania jest zgłaszany do rejestru używanych zasobów js-controller 8. Dodano `@iobroker /webserver` jako bezpośrednią zależność\nWymagany jest Admin 7.6.20+. Dodano ukraiński i brakujące tłumaczenia. Tryb kompaktowy nie może już zakończyć całego procesu hosta\nDodano `socket.io` jako bezpośrednią zależność, aby naprawić awarię „SocketClass is not a constructor” (#302)",
         "uk": "Порт прослуховування повідомляється в реєстр використовуваних ресурсів js-контролера 8. Додано `@iobroker /веб-сервер` як пряма залежність\nАдміністратор 7.6.20+ обов'язковий. Додані українські та відсутні переклади. Компактний режим більше не може вийти з усього хост-процесу\nДодано `socket.io` як пряму залежність для виправлення аварії «SocketClass не є конструктором» (#302)",
         "zh-cn": "监听端口将报告给 js-controller 8 的已用资源注册表。添加了 “@iobroker /webserver” 作为直接依赖关系\n需要管理员 7.6.20+。添加了乌克兰语和缺失的翻译。紧凑模式不再可以退出整个主机进程\n添加了 `socket.io` 作为直接依赖项来修复崩溃 “SocketClass 不是构造函数” (#302)"
-      },
-      "9.0.0": {
-        "en": "Adapter requires node.js >= 22 now.\nUpdated packages",
-        "de": "Adapter benötigt jetzt node.js >= 22.\nNeue Pakete",
-        "ru": "Теперь для адаптера требуется файл node.js >= 22.\nОбновленные пакеты",
-        "pt": "O adaptador exige node.js >= 2.\nPacotes novos",
-        "nl": "Voor de adapter is nu node.js >= 22 nodig.\nBijgewerkte pakketten",
-        "fr": "Adapter nécessite node.js >= 22.\nPackages mis à jour",
-        "it": "Adapter richiede node.js >= 2 ora.\nPacchi nuovi",
-        "es": "El adaptador necesita node.js >= 22 ahora.\nPaquetes nuevos",
-        "pl": "Adapter wymaga teraz node.js >= 22.\nZaktualizowane pakiety",
-        "uk": "Тепер адаптер вимагає node.js >= 22.\nОновлені пакети",
-        "zh-cn": "适配器现在需要 node.js >= 22。\n更新的软件包"
       }
     },
     "authors": [

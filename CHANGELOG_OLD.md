@@ -1,4 +1,9 @@
 # Older changes
+## 9.1.0 (2026-11-30)
+* (@AlanSRU) Added the settings *Ping interval* and *Ping timeout* of socket.io (defaults unchanged: 120000/30000 ms), see ioBroker/socketio-package#25
+* (@GermanBluefox) Improved authentication
+* (@GermanBluefox) Updated packages
+
 ## 9.0.2 (2026-10-13)
 * (@GermanBluefox) The listening port is reported to the registry of used resources of js-controller 8. Added `@iobroker/webserver` as a direct dependency
 * (@GermanBluefox) Admin 7.6.20+ is required. Added Ukrainian and missing translations. Compact mode no longer can exit the whole host process

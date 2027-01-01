@@ -93,7 +93,7 @@ This is also required for a page on `localhost`, e.g. during development: `http:
 -->
 
 ## Changelog
-### **WORK IN PROGRESS**
+### 9.5.0 (2027-01-01)
 * (@GermanBluefox) Redundant pair of js-controller: supports the mode `warm`. The instance already runs on the second host and takes over within a few seconds
 * (@GermanBluefox) The warning of the unencrypted login in the settings is translated now
 * (@GermanBluefox) Updated packages (`@iobroker/adapter-core` 4.0)
@@ -112,11 +112,6 @@ This is also required for a page on `localhost`, e.g. during development: `http:
 
 ### 9.2.0 (2026-12-02)
 * (@GermanBluefox) Deprecated: socket.io is no longer supported by ioBroker, and this adapter is not developed further. Use the adapter ws instead; web 10 has its own socket and no longer uses a socketio instance. The adapter warns about it in the log at start
-
-### 9.1.0 (2026-11-30)
-* (@AlanSRU) Added the settings *Ping interval* and *Ping timeout* of socket.io (defaults unchanged: 120000/30000 ms), see ioBroker/socketio-package#25
-* (@GermanBluefox) Improved authentication
-* (@GermanBluefox) Updated packages
 
 [Older changelogs can be found there](CHANGELOG_OLD.md)
 
