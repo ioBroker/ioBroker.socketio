@@ -28,5 +28,9 @@
   "ms": "ms",
   "ping_help": "ms. Quanto velocemente viene rilevata una connessione persa; valori più piccoli la rilevano prima, ad es. dopo un failover. Predefinito 120000 / 30000",
   "Allowed addresses for the login": "Indirizzi consentiti per l'accesso",
-  "loginOrigins_help": "Pagine web su altri server che ricevono un token di accesso dopo il login, ad esempio https://visu.example.com. Le pagine su questo host sono sempre consentite."
+  "loginOrigins_help": "Pagine web su altri server che ricevono un token di accesso dopo il login, ad esempio https://visu.example.com. Le pagine su questo host sono sempre consentite.",
+  "Warning!": "Avviso!",
+  "Unsecure_Auth": "La password viene inviata non cifrata tramite una connessione non sicura. Per proteggere le password, abilitare la connessione sicura (HTTPS)!",
+  "Ignore warning": "Ignora avviso",
+  "Disable authentication": "Disabilita l'autenticazione"
 }

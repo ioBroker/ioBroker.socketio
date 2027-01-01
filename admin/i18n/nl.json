@@ -28,5 +28,9 @@
   "ms": "ms",
   "ping_help": "ms. Hoe snel een verbroken verbinding wordt gedetecteerd; kleinere waarden detecteren dit eerder, bijv. na een failover. Standaard 120000 / 30000",
   "Allowed addresses for the login": "Toegestane adressen voor het inloggen",
-  "loginOrigins_help": "Webpagina's op andere servers die na het inloggen een toegangstoken krijgen, bijv. https://visu.example.com. Pagina's op deze host zijn altijd toegestaan."
+  "loginOrigins_help": "Webpagina's op andere servers die na het inloggen een toegangstoken krijgen, bijv. https://visu.example.com. Pagina's op deze host zijn altijd toegestaan.",
+  "Warning!": "Waarschuwing!",
+  "Unsecure_Auth": "Het wachtwoord wordt onversleuteld via een onveilige verbinding verzonden. Ter beveiliging van de wachtwoorden de beveiligde verbinding (HTTPS) inschakelen!",
+  "Ignore warning": "Waarschuwing negeren",
+  "Disable authentication": "Authenticatie uitschakelen"
 }
