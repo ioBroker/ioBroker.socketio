@@ -373,6 +373,8 @@ class SocketIoAdapter extends adapter_core_1.Adapter {
         }
     }
     async main() {
+        // On the slave of a redundant pair everything is loaded, but the server starts when its host is the master
+        await this.redundancy?.whenActive?.();
         this.log.warn('This adapter is deprecated: socket.io is no longer supported by ioBroker. Please use the adapter "ws" instead (web 10 has its own socket and no longer uses this instance).');
         if (this.config.auth) {
             const { origins, invalid } = (0, loginOrigins_1.parseLoginOrigins)(this.config.loginOrigins);
