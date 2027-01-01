@@ -27,3 +27,13 @@ updates:
       - dependency-name: '@types/node'
         update-types:
           - 'version-update:semver-major'
+      # The adapter speaks the protocol of socket.io 2. Clients of this protocol cannot connect to a newer major version
+      - dependency-name: 'socket.io'
+        update-types:
+          - 'version-update:semver-major'
+      - dependency-name: 'socket.io-client'
+        update-types:
+          - 'version-update:semver-major'
+      - dependency-name: '@types/socket.io'
+        update-types:
+          - 'version-update:semver-major'
