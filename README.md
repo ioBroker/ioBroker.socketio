@@ -74,7 +74,7 @@ It is suggested to use [socket class](https://github.com/ioBroker/socket-client)
 ## Tuning Web-Sockets
 On some web-sockets clients, there is a performance problem with communication.
 Sometimes this issue is due to the fallback of socket.io communication on a long polling mechanism.
-You can set the option *Force Web-Sockets* to force using only web-sockets transport.
+You can set the option *Force WebSockets* to force using only web-sockets transport.
 
 *Ping interval* and *Ping timeout* (in ms, default 120000 and 30000) define how fast a lost connection is detected.
 With the defaults, a client may show frozen values for up to 2.5 minutes after the server is gone, e.g. after a failover to another host.
@@ -93,6 +93,11 @@ This is also required for a page on `localhost`, e.g. during development: `http:
 -->
 
 ## Changelog
+
+### **WORK IN PROGRESS**
+
+- (@Apollon77) Revised all texts and the translations
+
 ### 9.5.0 (2027-01-01)
 * (@GermanBluefox) Redundant pair of js-controller: supports the mode `warm`. The instance already runs on the second host and takes over within a few seconds
 * (@GermanBluefox) The warning of the unencrypted login in the settings is translated now
