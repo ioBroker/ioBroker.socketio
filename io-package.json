@@ -16,17 +16,17 @@
       "zh-cn": "socket.io"
     },
     "desc": {
-      "en": "DEPRECATED (use ws): This adapter allows to communicate different web applications with ioBroker",
-      "de": "VERALTET (ws benutzen): Dieser Adapter ermöglicht die Kommunikation verschiedener Web-Anwendungen mit ioBroker",
-      "ru": "УСТАРЕЛ (используйте ws): Этот адаптер позволяет соединяться различным веб-приложениям с ioBroker",
-      "pt": "OBSOLETO (use ws): Este adaptador permite comunicar diferentes aplicativos da web com ioBroker",
-      "nl": "VEROUDERD (gebruik ws): Met deze adapter kunt u verschillende webtoepassingen communiceren met ioBroker",
-      "fr": "OBSOLÈTE (utilisez ws) : Cet adaptateur permet de communiquer différentes applications web avec ioBroker",
-      "it": "DEPRECATO (usare ws): Questo adattatore consente di comunicare diverse applicazioni Web con ioBroker",
-      "es": "OBSOLETO (use ws): Este adaptador permite comunicar diferentes aplicaciones web con ioBroker",
-      "pl": "PRZESTARZAŁY (użyj ws): Ten adapter umożliwia komunikację z różnymi aplikacjami WWW za pomocą ioBroker",
-      "uk": "ЗАСТАРІЛИЙ (використовуйте ws): Цей адаптер дозволяє спілкуватися різним веб-додаткам з ioBroker",
-      "zh-cn": "已弃用（请使用 ws）：该适配器允许与ioBroker通信不同的Web应用程序"
+      "en": "DEPRECATED (use ws): Lets web applications communicate with ioBroker",
+      "de": "VERALTET (ws verwenden): Ermöglicht Webanwendungen die Kommunikation mit ioBroker",
+      "ru": "УСТАРЕЛ (используйте ws): позволяет веб-приложениям обмениваться данными с ioBroker",
+      "pt": "OBSOLETO (use o ws): permite que aplicativos web se comuniquem com o ioBroker",
+      "nl": "VEROUDERD (gebruik ws): Laat webapplicaties met ioBroker communiceren",
+      "fr": "OBSOLÈTE (utiliser ws) : permet aux applications web de communiquer avec ioBroker",
+      "it": "DEPRECATO (usare ws): permette alle applicazioni web di comunicare con ioBroker",
+      "es": "OBSOLETO (usar ws): permite que las aplicaciones web se comuniquen con ioBroker",
+      "pl": "PRZESTARZAŁY (użyj ws): umożliwia aplikacjom internetowym komunikację z ioBroker",
+      "uk": "ЗАСТАРІЛИЙ (використовуйте ws): дає змогу веб-застосункам обмінюватися даними з ioBroker",
+      "zh-cn": "已弃用（请使用 ws）：让 Web 应用程序与 ioBroker 通信"
     },
     "news": {
       "9.5.0": {
